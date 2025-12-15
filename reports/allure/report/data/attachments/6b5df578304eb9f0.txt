@@ -1,0 +1,2 @@
+[32mINFO    [0m root:conftest.py:21 ===== START TEST: test_logout =====
+[32mINFO    [0m root:conftest.py:25 ===== END TEST: test_logout =====

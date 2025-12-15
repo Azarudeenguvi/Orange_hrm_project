@@ -1,0 +1,2 @@
+[32mINFO    [0m root:conftest.py:21 ===== START TEST: test_delete_user =====
+[32mINFO    [0m root:conftest.py:25 ===== END TEST: test_delete_user =====

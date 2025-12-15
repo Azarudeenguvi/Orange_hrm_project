@@ -1,0 +1,2 @@
+[32mINFO    [0m root:conftest.py:21 ===== START TEST: test_verify_visible_and_clickable_of_menu_items =====
+[32mINFO    [0m root:conftest.py:25 ===== END TEST: test_verify_visible_and_clickable_of_menu_items =====

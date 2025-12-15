@@ -1,0 +1,2 @@
+[32mINFO    [0m root:conftest.py:21 ===== START TEST: test_successful_login[Admin-admin123] =====
+[32mINFO    [0m root:conftest.py:25 ===== END TEST: test_successful_login[Admin-admin123] =====
